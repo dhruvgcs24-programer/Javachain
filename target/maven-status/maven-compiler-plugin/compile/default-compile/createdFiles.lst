@@ -1,0 +1,6 @@
+com\javachain\core\Blockchain$1.class
+com\javachain\model\Certificate.class
+com\javachain\model\Block.class
+com\javachain\core\Blockchain.class
+util\HashUtil.class
+com\javachain\Main.class
